@@ -1,10 +1,10 @@
 #!/bin/bash
-# Build MovieCapture.app. Usage: ./build.sh [install]
+# Build FrameRec.app. Usage: ./build.sh [install]
 #   install  → copy to ~/Applications and (re)launch it
 set -euo pipefail
 cd "$(dirname "$0")"
 
-APP_NAME=MovieCapture
+APP_NAME=FrameRec
 APP="build/$APP_NAME.app"
 IDENTITY="${CODESIGN_IDENTITY:-Apple Development}"
 

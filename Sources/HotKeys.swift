@@ -18,11 +18,11 @@ final class HotKeyCenter {
         handlers[id] = handler
 
         var ref: EventHotKeyRef?
-        let hotKeyID = EventHotKeyID(signature: OSType(0x4D56_4350) /* 'MVCP' */, id: id)
+        let hotKeyID = EventHotKeyID(signature: OSType(0x4652_4543) /* 'FREC' */, id: id)
         let status = RegisterEventHotKey(UInt32(keyCode), UInt32(modifiers), hotKeyID,
                                          GetApplicationEventTarget(), 0, &ref)
         guard status == noErr, let ref else {
-            NSLog("MovieCapture: failed to register hotkey \(keyCode) (status \(status))")
+            NSLog("FrameRec: failed to register hotkey \(keyCode) (status \(status))")
             return false
         }
         refs.append(ref)

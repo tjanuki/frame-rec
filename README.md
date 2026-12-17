@@ -1,9 +1,9 @@
-# MovieCapture
+# FrameRec
 
 A tiny macOS menu bar app for recording an area of the screen with one shortcut.
 
 macOS's ⇧⌘5 remembers your last area, but you still have to open its toolbar and click **Record** each time.
-MovieCapture starts recording from a single hotkey, either for a freshly selected area or for the same fixed
+FrameRec starts recording from a single hotkey, either for a freshly selected area or for the same fixed
 area as last time.
 
 ## Shortcuts
@@ -47,12 +47,12 @@ Open Recordings Folder · Launch at Login · Record Last Area Now (no adjusting 
 ## Build and install
 
 ```sh
-./build.sh           # → build/MovieCapture.app
-./build.sh install   # → ~/Applications/MovieCapture.app, then launches it
+./build.sh           # → build/FrameRec.app
+./build.sh install   # → ~/Applications/FrameRec.app, then launches it
 ```
 
 On first launch, macOS asks for **Screen & System Audio Recording** permission
-(System Settings → Privacy & Security). Grant it, then quit and reopen MovieCapture.
+(System Settings → Privacy & Security). Grant it, then quit and reopen FrameRec.
 
 **Code signing:** `build.sh` signs with the first `Apple Development` identity in your keychain, so the permission
 survives rebuilds. Use a different identity with `CODESIGN_IDENTITY="…" ./build.sh`. Without one, the app is
@@ -67,7 +67,7 @@ matching menu `key:` labels), then run `./build.sh install`.
 
 ## Scripting
 
-`MovieCapture --select` / `--adjust` open the ⇧⌘6 / ⇧⌘7 UI on launch.
+`FrameRec --select` / `--adjust` open the ⇧⌘6 / ⇧⌘7 UI on launch.
 
 ## Source layout
 

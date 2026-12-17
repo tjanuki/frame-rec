@@ -20,7 +20,7 @@ final class Recorder: NSObject, SCStreamDelegate, SCStreamOutput, SCRecordingOut
     private var recordingOutput: SCRecordingOutput?
     private var outputURL: URL?
     private var finished = false
-    private let sampleQueue = DispatchQueue(label: "local.moviecapture.samples")
+    private let sampleQueue = DispatchQueue(label: "local.framerec.samples")
 
     /// Called on the main queue when a recording ends (URL of the movie, or an error).
     var onFinish: ((URL?, Error?) -> Void)?

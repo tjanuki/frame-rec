@@ -3,13 +3,13 @@
 <plist version="1.0">
 <dict>
     <key>CFBundleIdentifier</key>
-    <string>local.moviecapture</string>
+    <string>local.framerec</string>
     <key>CFBundleName</key>
-    <string>MovieCapture</string>
+    <string>FrameRec</string>
     <key>CFBundleDisplayName</key>
-    <string>MovieCapture</string>
+    <string>FrameRec</string>
     <key>CFBundleExecutable</key>
-    <string>MovieCapture</string>
+    <string>FrameRec</string>
     <key>CFBundlePackageType</key>
     <string>APPL</string>
     <key>CFBundleShortVersionString</key>
@@ -23,6 +23,6 @@
     <key>NSHighResolutionCapable</key>
     <true/>
     <key>NSScreenCaptureUsageDescription</key>
-    <string>MovieCapture records the screen area you select.</string>
+    <string>FrameRec records the screen area you select.</string>
 </dict>
 </plist>

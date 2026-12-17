@@ -209,7 +209,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         if !CGPreflightScreenCaptureAccess() {
             let alert = NSAlert()
             alert.messageText = "Screen Recording permission needed"
-            alert.informativeText = "Allow MovieCapture in System Settings → Privacy & Security → Screen & System Audio Recording, then quit and reopen MovieCapture."
+            alert.informativeText = "Allow FrameRec in System Settings → Privacy & Security → Screen & System Audio Recording, then quit and reopen FrameRec."
             alert.addButton(withTitle: "Open System Settings")
             alert.addButton(withTitle: "Cancel")
             NSApp.activate(ignoringOtherApps: true)
@@ -245,10 +245,10 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
             session?.updateElapsed(seconds)
             button.toolTip = "Click to stop recording"
         } else {
-            button.image = NSImage(systemSymbolName: "record.circle", accessibilityDescription: "MovieCapture")
+            button.image = NSImage(systemSymbolName: "record.circle", accessibilityDescription: "FrameRec")
             button.contentTintColor = nil
             button.title = ""
-            button.toolTip = "MovieCapture"
+            button.toolTip = "FrameRec"
         }
     }
 
@@ -297,7 +297,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         menu.addItem(login)
 
         menu.addItem(.separator())
-        menu.addItem(item("Quit MovieCapture", #selector(quit), key: "q", mods: .command))
+        menu.addItem(item("Quit FrameRec", #selector(quit), key: "q", mods: .command))
         return menu
     }
 
