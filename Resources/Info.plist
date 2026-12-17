@@ -10,6 +10,8 @@
     <string>FrameRec</string>
     <key>CFBundleExecutable</key>
     <string>FrameRec</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
     <key>CFBundlePackageType</key>
     <string>APPL</string>
     <key>CFBundleShortVersionString</key>

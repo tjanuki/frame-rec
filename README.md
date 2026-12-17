@@ -78,3 +78,4 @@ matching menu `key:` labels), then run `./build.sh install`.
 | `Sources/RegionSession.swift` | ⇧⌘7 adjustable area, recording frame, floating toolbar |
 | `Sources/Recorder.swift` | ScreenCaptureKit stream → `.mov` file |
 | `Sources/HotKeys.swift` | Global hotkey registration |
+| `Resources/AppIcon-1024.png` | App icon source; `build.sh` turns it into `AppIcon.icns` |

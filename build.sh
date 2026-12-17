@@ -18,6 +18,15 @@ swiftc -O -swift-version 5 \
 
 cp Resources/Info.plist "$APP/Contents/Info.plist"
 
+# App icon: Resources/AppIcon-1024.png → AppIcon.icns
+ICONSET="build/AppIcon.iconset"
+rm -rf "$ICONSET" && mkdir -p "$ICONSET"
+for size in 16 32 128 256 512; do
+  sips -z $size $size Resources/AppIcon-1024.png --out "$ICONSET/icon_${size}x${size}.png" >/dev/null
+  sips -z $((size * 2)) $((size * 2)) Resources/AppIcon-1024.png --out "$ICONSET/icon_${size}x${size}@2x.png" >/dev/null
+done
+iconutil -c icns "$ICONSET" -o "$APP/Contents/Resources/AppIcon.icns"
+
 # A stable signing identity keeps the Screen Recording permission across rebuilds.
 if ! codesign --force --sign "$IDENTITY" "$APP" 2>/dev/null; then
   echo "warning: '$IDENTITY' identity not found; ad-hoc signing (permission must be re-granted after each rebuild)"
